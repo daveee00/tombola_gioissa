@@ -233,3 +233,44 @@ main {
     font-size: 1.2rem;
   }
 }
+
+@media (max-height: 700px) {
+    main {
+    height: 70%;
+  }
+  .wrap {
+    height: 100%;
+  }
+  .tombola-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 3rem);
+    grid-auto-rows: 3rem;
+    gap: 8px;
+  }
+  .tombola-grid .number {
+    width: 3rem;
+    height: 3rem;
+    font-size: 1rem;
+    letter-spacing: 0;
+  }
+
+  .next {
+    width: 180px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 12px;
+  }
+
+  #extract {
+    width: 100%;
+    height: 64px;
+    border: none;
+    border-radius: 2400px;
+    font-family: "fascinate", Helvetica, sans-serif;
+    text-transform: lowercase;
+    font-size: 1.2rem;
+  }
+}
