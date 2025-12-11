@@ -18,7 +18,7 @@ body {
 /* ----------------------------- */
 /*        PANNELLI VARI          */
 /* ----------------------------- */
-@media (min-height: 701px && max-height: 949px) {}
+
 footer {
   position: fixed;
   display: flex;
